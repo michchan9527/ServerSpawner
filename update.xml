@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+    <version>2.0.0.1</version>
+    
+    <url>https://github.com/michchan9527/ServerSpawner/releases/download/v2.0.0.1/Spawner.zip</url>
+    
+    <changelog>https://github.com/michchan9527/ServerSpawner/releases/tag/v2.0.0.1</changelog>
+    
+    <mandatory>false</mandatory>
+</item>
